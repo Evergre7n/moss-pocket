@@ -118,4 +118,4 @@ cargo test --workspace --locked -- --include-ignored --test-threads=1
 
 ## License
 
-The original MOSS Pocket code and documentation are available under the [MIT License](LICENSE). The MOSS marks and bundled fonts have separate [asset notices](docs/ASSET-NOTICES.md). The [third-party notices](THIRD-PARTY-NOTICES.md) list dependencies and their licenses.
+The original MOSS Pocket code, build scripts and documentation use [Banthropic 1.0](LICENSE). See [NOTICE.md](NOTICE.md) for scope and credits. The original v1.0.0 release retains its included MIT license. The MOSS marks and bundled fonts have separate [asset notices](docs/ASSET-NOTICES.md). The [third-party notices](THIRD-PARTY-NOTICES.md) list dependencies and their licenses.

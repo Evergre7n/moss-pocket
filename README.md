@@ -144,4 +144,4 @@ docs/format.md    笔记库的文件格式与加密设计
 
 ## 许可证
 
-MOSS Pocket 的原创软件代码与文档采用 [MIT License](LICENSE)。品牌标识和内嵌字体的声明见[素材说明](docs/ASSET-NOTICES.md)。发布包根目录的 `THIRD-PARTY-NOTICES.md` 可逐项查阅第三方组件及其许可证。
+MOSS Pocket 的原创代码、构建脚本与文档采用 [Banthropic 1.0](LICENSE.zh-CN.txt)（[English](LICENSE)）。署名和适用范围见 [NOTICE.md](NOTICE.md)。原 v1.0.0 发行包仍按其随附的 MIT 许可使用。品牌标识和内嵌字体的声明见[素材说明](docs/ASSET-NOTICES.md)。发布包根目录的 `THIRD-PARTY-NOTICES.md` 可逐项查阅第三方组件及其许可证。

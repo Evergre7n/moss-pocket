@@ -1,9 +1,11 @@
+# Copyright (c) 2026 MOSS Pocket contributors
+# Original code in this crate is licensed under Banthropic 1.0.
 [package]
 name = "mp-core"
 description = "MOSS-Pocket 的平台无关核心：加密、库文件格式、数据模型、编辑逻辑"
 version.workspace = true
 edition.workspace = true
-license.workspace = true
+license-file.workspace = true
 
 [dependencies]
 aes-gcm = "0.11"

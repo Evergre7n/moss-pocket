@@ -4,7 +4,7 @@ members = ["crates/mp-core", "crates/mp-app"]
 
 [workspace.package]
 version = "1.0.0"
-license = "MIT"
+license-file = "LICENSE"
 edition = "2021"
 
 [profile.release]

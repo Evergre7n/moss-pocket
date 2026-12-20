@@ -1,9 +1,11 @@
+# Copyright (c) 2026 MOSS Pocket contributors
+# Original code in this crate is licensed under Banthropic 1.0.
 [package]
 name = "mp-app"
 description = "MOSS-Pocket 桌面应用"
 version.workspace = true
 edition.workspace = true
-license.workspace = true
+license-file.workspace = true
 
 [[bin]]
 name = "MOSS-Pocket"
